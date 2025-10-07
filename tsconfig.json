@@ -5,11 +5,6 @@
     "esModuleInterop": true,
     "forceConsistentCasingInFileNames": true,
     "strict": true,
-    "skipLibCheck": true
-  },
-  "references": [
-    {
-      "path": "./tsconfig.dashboard.json"
-    }
-  ]
+    "skipLibCheck": true,
+  }
 }

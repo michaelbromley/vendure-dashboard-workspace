@@ -14,7 +14,7 @@
       // type safety in your dashboard extensions.
       // This path assumes a root-level tsconfig.json file.
       // You may need to adjust it if your project structure is different.
-      "@/vdb/*": ["./node_modules/@vendure/dashboard/src/lib/*"]
+      "@/vdb/*": ["../../node_modules/@vendure/dashboard/src/lib/*"]
     }
   },
   "include": ["src/plugins/**/dashboard/*", "src/gql/**/*.ts"]

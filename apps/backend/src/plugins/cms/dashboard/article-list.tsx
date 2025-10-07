@@ -22,8 +22,9 @@ const getArticleList = graphql(`
                 id
                 createdAt
                 updatedAt
-                name
+                code
             }
+            totalItems
         }
     }
 `);
@@ -55,10 +56,10 @@ export const articleList: DashboardRouteDefinition = {
             deleteMutation={deleteArticleDocument}
             route={route}
             customizeColumns={{
-                title: {
+                code: {
                     cell: ({ row }) => {
                         const post = row.original;
-                        return <DetailPageButton id={post.id} label={post.title} />;
+                        return <DetailPageButton id={post.id} label={post.code} />;
                     },
                 },
             }}
